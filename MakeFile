@@ -1,0 +1,2 @@
+all:
+	g++ main.cpp chip.cpp platform.cpp -I./include -L./lib -lmingw32 -lSDL3 -o chip.exe
