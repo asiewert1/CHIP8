@@ -1,1 +1,1 @@
-This is an emulator for CHIP-8 I made for fun, following some tutorials. There are some small bugs, but most of the functionality is there. The SDL library is needed. With the given code, you can run in the command prompt something like chip 30 3 Tetris.ch8
+This is an emulator for CHIP-8 I made for fun, following some tutorials. There are some small bugs, but most of the functionality is there. The SDL library is needed. With the given code, you can run in command prompt something like "chip 30 3 Tetris.ch8" representing exe name, scale, delay, and ROM.
